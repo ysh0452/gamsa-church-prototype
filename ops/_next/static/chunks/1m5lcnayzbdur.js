@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,85253,t=>{"use strict";var e=t.i(91513),i=t.i(13833);t.s(["default",0,function(){return(0,e.useEffect)(()=>{window.location.replace((0,i.e)(null===(0,i.D)()?"/login/":"/applications/"))},[]),null}])}]);
